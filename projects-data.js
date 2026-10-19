@@ -35,6 +35,20 @@ const PROJECTS_DATA = {
         lien: "agenda_ccas.pdf"
       },
       {
+        id: "forum-des-asso",
+        title: "Forum des associations — Montfermeil",
+        year: 2026,
+        mockup: "img/affiche_forum_asso.webp",
+        description: `Durant mon stage de fin de 2e année à la mairie de Montfermeil (93370), j’ai réalisé une affiche pour communiquer sur le Forum des Association, organisé chaque année par la ville.\n\nL’objectif était de mettre en avant quatre thèmes : l’éducation, la culture, la solidarité, et le sport.\n J’ai donc commencé par réaliser un moodboard pour rassembler mes inspirations.\nJ’ai voulu présenter un style plutôt illustré, et essayer de construire moi-même en tracé vectoriel les lettres du “Forum des associations” (ce que j’ai fait dans un premier temps de manière assez fortuite). Ma tutrice m’a par la suite encouragé à approfondir cette idée et en me donnant quelques conseils, j’ai réussi à obtenir le résultat que je souhaitais. \n\n Les points importants étaient de mettre en avant ces thèmes, et assurer la bonne lisibilité des informations clés (date, adresse, heure de l’inauguration, etc) \n\n J’ai travaillé sur Illustrator pour le premier fichier, et sur Indesign pour les déclinaisons d’autres formats (A1, A3, A5, Facebook, Instagram, bâches de 3 et 5 mètres).\n Enfin, j’ai exporté le projet final avec les bons paramètres d’impression (fonds perdus, traits de coupe, résolution).\n\n Je suis très satisfaite du résultat, d’autant plus que j’ai eu la chance d’être assez libre sur le choix de la direction artistique du projet !\n\n Cela m’a donc permis de : \n\n● Réfléchir à une direction artistique complète, \n● Travailler en autonomie et savoir rebondir selon les contraintes et demandes d’ajustement,\n● Améliorer ma maîtrise d’Illustrator et Indesign.`,
+        competences: ["Créativité", "Design graphique", "Illustrator", "Indesign"],
+        logiciels: [
+          { src: "img/illustrator.png", alt: "Illustrator" },
+          { src: "img/figma.png",  alt: "Figma" },
+          { src: "img/indesign.webp",   alt: "Indesign" }
+        ],
+        lien: "forum_asso.pdf"
+      },
+      {
         id: "fete-de-l-enfance",
         title: "La Fête de l'enfance — Montfermeil",
         year: 2026,
